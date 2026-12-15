@@ -1,0 +1,10 @@
+# Mağaza paketi (node pack.mjs ile yeniden üretilir)
+dist/
+node_modules/
+*.log
+
+# Editör / işletim sistemi
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

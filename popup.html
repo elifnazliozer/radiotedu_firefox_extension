@@ -10,7 +10,8 @@
     <img class="logo-light" src="assets/img/logo.png" alt="RadioTEDU">
     <img class="logo-dark" src="assets/img/logo-white.png" alt="" aria-hidden="true">
     <div class="hdr-right">
-      <a href="https://radiotedu.com" target="_blank">Siteyi aç ↗</a>
+      <a id="site" href="https://radiotedu.com" target="_blank">Siteyi aç ↗</a>
+      <button id="lang" type="button">EN</button>
       <button id="theme" type="button" aria-pressed="false">
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
           <g class="sun">
@@ -28,21 +29,42 @@
   <div class="kicker" lang="en">The voice of TED University</div>
 
   <section class="now">
-    <img id="art" src="assets/img/radiotedu-main.jpg" alt="">
-    <div class="info">
-      <div class="live" id="live">Canlı</div>
-      <div id="title" lang="tr">Bir kanal seç</div>
-      <div id="track"></div>
+    <div id="backdrop" aria-hidden="true"></div>
+    <div class="row">
+      <img id="art" src="assets/img/radiotedu-main.jpg" alt="">
+      <div class="info">
+        <div class="live" id="live">Canlı</div>
+        <div id="title" lang="tr">Bir kanal seç</div>
+        <div id="track"></div>
+        <div class="links" id="links">
+          <a id="spotify" target="_blank" rel="noreferrer">Spotify</a>
+          <a id="apple" target="_blank" rel="noreferrer" title="Apple Music">Apple</a>
+          <a id="amazon" target="_blank" rel="noreferrer">Amazon</a>
+        </div>
+      </div>
     </div>
-    <button id="toggle" aria-label="Oynat / durdur"></button>
+    <div class="bar">
+      <button id="toggle" aria-label="Oynat / durdur"></button>
+      <div class="program" id="program">
+        <div class="p-line"><a id="p-name" target="_blank" rel="noreferrer" lang="en"></a><span id="p-time"></span></div>
+        <div class="p-bar"><i id="p-fill"></i></div>
+      </div>
+      <button id="sleep" type="button" aria-label="Uyku zamanlayıcı" disabled></button>
+    </div>
   </section>
 
-  <div class="vol">Ses <input id="volume" type="range" min="0" max="1" step="0.01" value="1"></div>
+  <div class="vol"><span id="vol-label">Ses</span> <input id="volume" type="range" min="0" max="1" step="0.01" value="1"></div>
 
-  <div class="section">Kanallar</div>
+  <!-- son gazete: kayan haber şeridi -->
+  <a class="paper" id="paper" href="https://radiotedu.com/gazeteler/" target="_blank" rel="noreferrer">
+    <span class="ticker" id="ticker" aria-hidden="true"></span>
+  </a>
+
+  <div class="section" id="channels-label">Kanallar</div>
   <ul id="stations"></ul>
 
   <script src="stations.js"></script>
+  <script src="i18n.js"></script>
   <script src="popup.js"></script>
 </body>
 </html>

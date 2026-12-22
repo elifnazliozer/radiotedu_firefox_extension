@@ -9,6 +9,10 @@ Siteyi açık tutmaya gerek yok; popup kapansa ve sekme değişse de yayın çal
 - 9 canlı kanal: RadioTEDU, Classic, Jazz, Lo-Fi, Rock, Energize, AI English, AI Français, Main Character
 - Çalan şarkı, sanatçı ve albüm kapağı (site API'sinden, ~10 sn'de bir yenilenir); durdurulmuşken de seçili kanalın şarkısı görünür
 - Oynat/durdur ve ses ayarı. Kanal seçmeden Oynat'a basılırsa ana kanal çalar
+- Şu an yayındaki program, saati ve ilerleme çizgisi
+- Çalan şarkıyı Spotify / Apple Music / Amazon'da açma, favori kanallar, uyku zamanlayıcı (15 / 30 / 60 dk)
+- En son Weekly TEDU gazetesine giden kayan haber şeridi
+- Arayüz dili: Türkçe / İngilizce (`i18n.js`)
 - Çalarken uzantı ikonunda kırmızı "ON" rozeti
 - Yayın koparsa (internet kesintisi vb.) otomatik yeniden bağlanma
 - radiotedu.com'un tasarımı (logo, Albert Sans fontu, renkler) ve açık / koyu tema düğmesi

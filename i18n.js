@@ -2,14 +2,14 @@
 const LANG_KEY = "rt_popup_lang";
 const STRINGS = {
   tr: {
-    openSite: "Siteyi aç ↗", volume: "Ses", channels: "Kanallar", pick: "Bir kanal seç",
+    kicker: "TED Üniversitesi’nin sesi", openSite: "Siteyi aç ↗", volume: "Ses", channels: "Kanallar", pick: "Bir kanal seç",
     idle: "Canlı", loading: "Bağlanıyor…", playing: "Canlı", error: "Bağlanılamadı",
     toggle: "Oynat / durdur", sleep: "Uyku zamanlayıcı: 15 / 30 / 60 dk sonra durdur", sleepOff: "Uyku zamanlayıcı: önce bir kanal çal", min: "dk",
     favAdd: "Favorilere ekle", favRemove: "Favorilerden çıkar", toLight: "Açık temaya geç", toDark: "Koyu temaya geç",
     switchLang: "Switch to English", paperAll: "Weekly TEDU gazetelerini oku", paperOut: (no) => `Weekly TEDU ${no}. sayı yayında`, paperRead: "Okumak için tıkla", locale: "tr-TR"
   },
   en: {
-    openSite: "Open site ↗", volume: "Volume", channels: "Stations", pick: "Pick a station",
+    kicker: "The voice of TED University", openSite: "Open site ↗", volume: "Volume", channels: "Stations", pick: "Pick a station",
     idle: "Live", loading: "Connecting…", playing: "Live", error: "Can't connect",
     toggle: "Play / stop", sleep: "Sleep timer: stop after 15 / 30 / 60 min", sleepOff: "Sleep timer: play a station first", min: "min",
     favAdd: "Add to favorites", favRemove: "Remove from favorites", toLight: "Switch to light theme", toDark: "Switch to dark theme",
